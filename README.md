@@ -34,8 +34,7 @@ calculator_app_fullstack/
 │   ├── src/
 │   └── pom.xml
 ├── frontend/         # Interface React
-│   ├── src/
-│   └── package.json
+│   └── README.md
 └── README.md
 ```
 
